@@ -1,0 +1,20 @@
+{
+  "sign_in": "تسجيل الدخول",
+  "email_address": "البريد الالكتروني",
+  "password": "كلمة المرور",
+  "dont_have_an_account": "لا يوجد لديك حساب؟ ",
+  "create_one": "انشئ حساب",
+  "create_account": "انشاء حساب",
+  "first_name": "الاسم الأول",
+  "last_name": "الاسم الأخير",
+  "sign_up" : "تسجيل",
+  "forgot_password" : "نسيت كلمة المرور ؟ ",
+  "reset": "إعادة تعيين",
+  "continue_word" :"استمرار",
+  "full_name": "الاسم الكامل",
+  "confirm_password": "تأكيد كلمة المرور",
+  "categories": "الأنواع",
+  "top_selling": "الأكثر شراء",
+  "notifications": "الاشعارات"
+
+}
